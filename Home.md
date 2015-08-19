@@ -1,1 +1,1 @@
-``Welcome to the iReport wiki!
+# Welcome to the iReport wiki!
