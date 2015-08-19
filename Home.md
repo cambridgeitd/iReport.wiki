@@ -18,3 +18,6 @@ Configuration and customization of the application is a pretty simple and straig
 3. Implement the [web services required by iReport](https://github.com/cambridgeitd/iReport/wiki/Web-Services-Required-by-iReport). The language used for the web services is unimportant, so long as they accept data from and send data to iReport as specified.
 4. Edit `/www/js/config.js` to match your implementation - refer to [config.js Settings](https://github.com/cambridgeitd/iReport/wiki/Config.js-Settings) for information on the settings contained in the file.
 5. Add your desired platforms in the Cordova project, build, and release
+
+## Questions?
+If you have questions about customizing the app or run into a problem, feel free to file an issue or contact us at [appsadmin@cambridgema.gov](appsadmin@cambridgema.gov).
