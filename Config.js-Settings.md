@@ -3,8 +3,8 @@
 Variable | Description
 ---- | ----
 `appShortName` | Short name of the application. i.e `iReport`.
-`appLongName` | Long name of the application. i.e `Cambridge iReport`
-`appVersion` | Version of the application. Should be the same version that's in `config.xml`
+`appLongName` | Long name of the application. i.e `Cambridge iReport`.
+`appVersion` | Version of the application. Should be the same version that's in `config.xml`.
 
 # Address Related Paramters
 
@@ -24,7 +24,8 @@ Variable | Description
 
 Variable | Description
 ---- | ----
-`maxAccAttempts` | Maximum number of attempts to get an acceptably precise location on the user. Default `5`
-`bestLat` | Latitude to use when location can't be determined. Default `42.376768`
-`bestLon` | Longitude to use when location can't be determined. Default `-71.120967`
-`reqAccuracy` | required resolution before accepting a GPS location (unless maxAccAttempts is reached). Specified in meters. Default `40`
+`ReportTypes` | Defines the acceptable report types and used to determine what kind of ticket layout to show.
+`maxAccAttempts` | Maximum number of attempts to get an acceptably precise location on the user. Default `5`.
+`bestLat` | Latitude to use when location can't be determined. Default `42.376768`.
+`bestLon` | Longitude to use when location can't be determined. Default `-71.120967`.
+`reqAccuracy` | required resolution before accepting a GPS location (unless maxAccAttempts is reached). Specified in meters. Default `40`.
