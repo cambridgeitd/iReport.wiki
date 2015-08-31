@@ -5,6 +5,8 @@ Variable | Description
 `appShortName` | Short name of the application. i.e `iReport`.
 `appLongName` | Long name of the application. i.e `Cambridge iReport`.
 `appVersion` | Version of the application. Should be the same version that's in `config.xml`.
+`ReportTypes` | Defines the acceptable report types and used to determine what kind of ticket layout to show.
+`Templates` | HTML for each page within the app.
 
 # Address Related Paramters
 
